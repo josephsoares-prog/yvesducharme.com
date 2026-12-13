@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://yvesducharme.com/sitemap.xml
+
+# AI summary: https://yvesducharme.com/llms.txt
