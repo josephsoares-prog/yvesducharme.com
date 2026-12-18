@@ -20,6 +20,5 @@ img,video{max-width:100%;height:auto}
   .stat b{font-size:28px}
   .cards{gap:16px}
   .card{padding:20px}
-  .link{display:inline-block;margin:14px 0 0}
   footer .wrap{justify-content:center;text-align:center}
 }
